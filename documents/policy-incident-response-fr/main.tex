@@ -1,0 +1,36 @@
+\documentclass[12pt]{article}
+
+% Load CFES common styles
+\usepackage{../../shared/styles/cfes-common}
+\usepackage{../../shared/styles/cfes-headers}
+\usepackage{../../shared/styles/ninecolors}
+
+\begin{document}
+
+% Title page
+\input{title_page}
+
+\newpage
+
+% Setup headers/footers (after preamble so no header there)
+\setupcfesheaders{Politique d'intervention aux incidents}
+
+% Table of contents
+\tableofcontents
+\newpage
+
+\input{sections/00-termes-definitions}
+\input{sections/01-objet}
+\input{sections/02-comite-d-intervention-aux-incidents}
+\input{sections/03-formulaire-d-intervention-aux-incidents}
+\input{sections/04-conflit-d-interets}
+\input{sections/05-procedure-d-intervention}
+\input{sections/06-confidentialite}
+\input{sections/07-rapport-au-ca}
+\input{sections/08-conservation-de-la-documentation}
+\input{sections/09-griefs}
+\input{sections/10-amendements}
+\input{sections/11-invalidation}
+\input{sections/12-preseance}
+
+\end{document}
