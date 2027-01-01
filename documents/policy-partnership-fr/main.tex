@@ -1,0 +1,31 @@
+\documentclass[12pt]{article}
+
+% Load CFES common styles
+\usepackage{../../shared/styles/cfes-common}
+\usepackage{../../shared/styles/cfes-headers}
+\usepackage{../../shared/styles/ninecolors}
+
+\begin{document}
+
+% Title page
+\input{title_page}
+
+\newpage
+
+% Setup headers/footers (after preamble so no header there)
+\setupcfesheaders{Politique de partenariats}
+
+% Table of contents
+\tableofcontents
+\newpage
+
+\input{sections/00-termes-definitions}
+\input{sections/01-partenaires-etudiants}
+\input{sections/02-partenaires-professionnels}
+\input{sections/03-approbation}
+\input{sections/04-examen-des-partenariats}
+\input{sections/05-amendements}
+\input{sections/06-invalidation}
+\input{sections/07-preseance}
+
+\end{document}

@@ -1,0 +1,36 @@
+\documentclass[12pt]{article}
+
+% Load CFES common styles
+\usepackage{../../shared/styles/cfes-common}
+\usepackage{../../shared/styles/cfes-headers}
+\usepackage{../../shared/styles/ninecolors}
+
+\begin{document}
+
+% Title page
+\input{title_page}
+
+\newpage
+
+% Setup headers/footers (after preamble so no header there)
+\setupcfesheaders{Incident Response Policy}
+
+% Table of contents
+\tableofcontents
+\newpage
+
+\input{sections/00-terms-definitions}
+\input{sections/01-purpose}
+\input{sections/02-incident-response-committee}
+\input{sections/03-incident-response-form}
+\input{sections/04-conflict-of-interest}
+\input{sections/05-response-procedure}
+\input{sections/06-confidentiality}
+\input{sections/07-reporting-to-the-board}
+\input{sections/08-retention-of-documentation}
+\input{sections/09-grievances}
+\input{sections/10-amendments}
+\input{sections/11-invalidation}
+\input{sections/12-superseding}
+
+\end{document}

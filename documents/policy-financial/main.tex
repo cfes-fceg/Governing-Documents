@@ -1,0 +1,32 @@
+\documentclass[12pt]{article}
+
+% Load CFES common styles
+\usepackage{../../shared/styles/cfes-common}
+\usepackage{../../shared/styles/cfes-headers}
+\usepackage{../../shared/styles/ninecolors}
+
+\begin{document}
+
+% Title page
+\input{title_page}
+
+\newpage
+
+% Setup headers/footers (after preamble so no header there)
+\setupcfesheaders{Financial Policy}
+
+% Table of contents
+\tableofcontents
+\newpage
+
+\input{sections/00-terms-definitions}
+\input{sections/01-contracts}
+\input{sections/02-membership-finances}
+\input{sections/03-signing-authority}
+\input{sections/04-financial-reporting}
+\input{sections/05-reimbursements}
+\input{sections/06-amendments}
+\input{sections/07-invalidation}
+\input{sections/08-superseding}
+
+\end{document}

@@ -1,0 +1,29 @@
+\documentclass[12pt]{article}
+
+% Load CFES common styles
+\usepackage{../../shared/styles/cfes-common}
+\usepackage{../../shared/styles/cfes-headers}
+\usepackage{../../shared/styles/ninecolors}
+
+\begin{document}
+
+% Title page
+\input{title_page}
+
+\newpage
+
+% Setup headers/footers (after preamble so no header there)
+\setupcfesheaders{Advocacy Policy}
+
+% Table of contents
+\tableofcontents
+\newpage
+
+\input{sections/00-terms-definitions}
+\input{sections/01-membership-input}
+\input{sections/02-official-statements}
+\input{sections/03-amendments}
+\input{sections/04-invalidation}
+\input{sections/05-superseding}
+
+\end{document}
